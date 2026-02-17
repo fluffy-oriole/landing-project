@@ -509,6 +509,9 @@ details > summary::marker {
     width: 88px;
     height: 56px;
     border-radius: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .zero-one-zero-five {
