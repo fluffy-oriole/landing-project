@@ -176,6 +176,7 @@ details > summary::marker {
 
 .row {
     display: flex;
+    flex-shrink: 0;
     align-items: center;
 }
 
@@ -519,8 +520,31 @@ details > summary::marker {
     font-style: normal;
     font-weight: 600;
     font-size: 16px;
-    /* text-decoration-line: underline;
-    color: #010205; */
     color: rgba(1, 2, 5, 0.4);
     margin-left: 38px;
+}
+
+.faq-podlozhka {
+    width: 1408px;
+    height: 732px;
+    padding: 66px 80px;
+    background: #FFFFFF;
+    border-radius: 28px;
+    margin: 16px;   
+}
+
+.faq {
+    width: 600px;
+    border-bottom: 1.5px solid black;
+    padding: 26px 24px 26px 24px;
+}
+
+.usual-black-text {
+    font-size: 24px;
+    line-height: 150%;
+}
+
+.fa-plus {
+    width: 24px;
+    height: 24px;
 }
